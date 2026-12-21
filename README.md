@@ -36,7 +36,7 @@ A finished street, zoomed and checked.
 
 <br clear="right">
 
-## Your numbers, at a glance
+## Numbers at a glance
 
 <img src="images/fields.jpg" width="260" align="right" alt="Settings, Fields: the numbers for Map focus, Mixed and Activity data, each with a drag handle">
 
@@ -83,12 +83,18 @@ Three looks: CRT + 8-bit Pixel, Glass + Neon Cabinet and Calm + Neon Cabinet. Hi
 
 <img src="images/welcome.jpg" width="260" align="right" alt="The first of five welcome pages: Welcome to PacTrac, over a Pac-Man maze">
 
-The first start opens a short welcome.
+Android 8 or newer is needed. More on the app: [0z0.xyz/pactrac](https://0z0.xyz/pactrac/).
 
-1. Android 8 or newer is needed.
-2. Download the `.apk` from the newest `android-` release under [Releases](../../releases), currently 0.36.0.
-3. Open the file and allow installs from this source once.
+**With ObtainX**, which keeps the app up to date:
 
-The app updates itself from the same releases. Every release is signed with the certificate whose SHA-256 fingerprint ends in `8399`.
+1. Install [ObtainX](https://github.com/bikram-agarwal/ObtainX/releases/latest) (also on [F-Droid](https://f-droid.org/packages/dev.bikram.obtainx/)).
+2. Scan the code with the phone, or [open the link on the phone](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/0z00z0/pactrac-releases). By hand, add `https://github.com/0z00z0/pactrac-releases`.
+3. Tap Add, then Install.
+
+<img src="images/pactrac-obtainx-qr.png" width="200" alt="QR code that adds PacTrac to ObtainX">
+
+**Without ObtainX:** download the `.apk` from the [newest release](../../releases/latest), open it and allow installs from this source once.
+
+The app also updates itself from these releases. Every release is signed with the certificate whose SHA-256 fingerprint ends in `8399`.
 
 <br clear="right">
