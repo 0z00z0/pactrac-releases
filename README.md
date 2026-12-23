@@ -87,11 +87,11 @@ Android 8 or newer is needed. More on the app: [0z0.xyz/pactrac](https://0z0.xyz
 
 **With ObtainX**, which keeps the app up to date:
 
-1. Install [ObtainX](https://github.com/bikram-agarwal/ObtainX/releases/latest) (also on [F-Droid](https://f-droid.org/packages/dev.bikram.obtainx/)).
-2. Scan the code with the phone, or [open the link on the phone](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/0z00z0/pactrac-releases). By hand, add `https://github.com/0z00z0/pactrac-releases`.
+1. Get [ObtainX](https://github.com/bikram-agarwal/ObtainX/releases/latest), a free app that keeps PacTrac up to date.
+2. Scan the code with the phone camera.
 3. Tap Add, then Install.
 
-<img src="images/pactrac-obtainx-qr.png" width="200" alt="QR code that adds PacTrac to ObtainX">
+<img src="images/pactrac-obtainx-qr.svg" width="240" alt="QR code that adds PacTrac to ObtainX">
 
 **Without ObtainX:** download the `.apk` from the [newest release](../../releases/latest), open it and allow installs from this source once.
 
