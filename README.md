@@ -6,6 +6,18 @@
 
 <p align="center">An Android app for running every street in town. Streets not yet run show as dots on the map, and running past a dot eats it.</p>
 
+<p align="center"><sub><a href="https://0z0.xyz/pactrac/">More about PacTrac on 0z0.xyz</a></sub></p>
+
+## On Android, with updates
+
+1. Get [ObtainX](https://github.com/bikram-agarwal/ObtainX/releases/latest), a free app that keeps PacTrac up to date.
+2. Scan the code with the phone camera.
+3. Tap Add, then Install.
+
+<img src="images/pactrac-obtainx-qr.svg" width="240" alt="QR code that adds PacTrac to ObtainX">
+
+**Without ObtainX:** download the `.apk` from the [newest release](../../releases/latest), open it and allow installs from this source once.
+
 <p align="center">
   <img src="images/hero.jpg" width="100%" alt="Three PacTrac screens during a run in central Paris: the map with one line of numbers, the map with four numbers and the streak, and a full screen of numbers">
 </p>
@@ -83,17 +95,7 @@ Three looks: CRT + 8-bit Pixel, Glass + Neon Cabinet and Calm + Neon Cabinet. Hi
 
 <img src="images/welcome.jpg" width="260" align="right" alt="The first of five welcome pages: Welcome to PacTrac, over a Pac-Man maze">
 
-Android 8 or newer is needed. More on the app: [0z0.xyz/pactrac](https://0z0.xyz/pactrac/).
-
-**With ObtainX**, which keeps the app up to date:
-
-1. Get [ObtainX](https://github.com/bikram-agarwal/ObtainX/releases/latest), a free app that keeps PacTrac up to date.
-2. Scan the code with the phone camera.
-3. Tap Add, then Install.
-
-<img src="images/pactrac-obtainx-qr.svg" width="240" alt="QR code that adds PacTrac to ObtainX">
-
-**Without ObtainX:** download the `.apk` from the [newest release](../../releases/latest), open it and allow installs from this source once.
+Android 8 or newer is needed.
 
 The app also updates itself from these releases. Every release is signed with the certificate whose SHA-256 fingerprint ends in `8399`.
 
